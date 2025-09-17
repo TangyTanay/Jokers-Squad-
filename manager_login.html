@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Management Portal</title>
+    <link rel="stylesheet" href="manager_login.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+      
+</head>
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="fas fa-bars"></i>
+        </label>
+        <label class="logo">MessPortal</label>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Booking.html">Booking</a></li>
+            <li><a href="Billing.html">Billing</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <div class="container"> 
+        <form onsubmit="sendEmail(); reset(); return false;">
+            <h3>MANAGEMENT LOGIN</h3>
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Email id" required>
+            <input type="password" id="phone" placeholder="Password" required>
+            <input type="text" id="phone" placeholder="Phone no." required>
+            <input type="password" id="phone" placeholder="Code for manager login" required>
+            <button type="submit"><a href="manegement.html">Send</a></button>
+        </form>
+    </div>
+    <footer>
+    &copy; 2025 Mess Management System | Designed for Smart Campuses
+  </footer>
+</body>
+</html>

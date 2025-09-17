@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Management Portal</title>
+    <link rel="stylesheet" href="Booking.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+      
+</head>
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="fas fa-bars"></i>
+        </label>
+        <label class="logo">MessPortal</label>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Booking.html">Booking</a></li>
+            <li><a href="Billing.html">Billing</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <section class="booking-section">
+    <h2>Meal Booking</h2>
+    <p class="subtitle">Reserve your meals in advance for a hassle-free experience</p>
+
+    <div class="booking-form">
+      <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="roll">Roll Number / ID:</label>
+        <input type="text" id="roll" placeholder="Enter your Roll Number" required>
+
+        <label for="meal">Select Meal:</label>
+        <select id="meal" required>
+          <option value="">-- Choose a Meal --</option>
+          <option value="breakfast">Breakfast</option>
+          <option value="lunch">Lunch</option>
+          <option value="dinner">Dinner</option>
+        </select>
+
+        <label for="date">Select Date:</label>
+        <input type="date" id="date" required>
+
+        <button type="submit" class="btn-book">Book Now</button>
+      </form>
+    </div>
+    <div class="booking-cards">
+      <div class="card">
+        <i class="fas fa-coffee"></i>
+        <h3>Breakfast</h3>
+        <p>Start your day with a healthy breakfast.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-utensils"></i>
+        <h3>Lunch</h3>
+        <p>Nutritious meals to keep you energized.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-pizza-slice"></i>
+        <h3>Dinner</h3>
+        <p>Delicious dinner to end your day right.</p>
+      </div>
+    </div>
+  </section>
+    <footer>
+    &copy; 2025 Mess Management System | Designed for Smart Campuses
+  </footer>
+</body>
+</html>

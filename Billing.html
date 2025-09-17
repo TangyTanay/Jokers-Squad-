@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mess Management Portal</title>
+  <link rel="stylesheet" href="Billing.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <nav>
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+      <i class="fas fa-bars"></i>
+    </label>
+    <label class="logo">MessPortal</label>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="Menu.html">Menu</a></li>
+      <li><a href="Booking.html">Booking</a></li>
+      <li><a class="active" href="Billing.html">Billing</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+   <section class="billing-section">
+    <h2>Billing System</h2>
+    <form class="billing-form" id="billingForm">
+      <div class="form-group">
+        <label for="name">Student Name</label>
+        <input type="text" id="name" placeholder="Enter student name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="id">Student ID</label>
+        <input type="text" id="id" placeholder="Enter student ID" required>
+      </div>
+
+      <div class="form-group">
+        <label for="meal">Meal Type</label>
+        <select id="meal" required>
+          <option value="">Select Meal</option>
+          <option value="Breakfast-30">Breakfast - ₹30</option>
+          <option value="Lunch-50">Lunch - ₹50</option>
+          <option value="Dinner-60">Dinner - ₹60</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="qty">Quantity</label>
+        <input type="number" id="qty" min="1" value="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <button type="submit" class="btn">Generate Bill</button>
+    </form>
+  </section>
+  <div class="rating-container">
+    <div class="meal-name">Rate Us</div>
+    <form>
+      <div class="stars">
+        <input type="radio" id="star5" name="rating" value="5">
+        <label for="star5">&#9733;</label>
+        
+        <input type="radio" id="star4" name="rating" value="4">
+        <label for="star4">&#9733;</label>
+        
+        <input type="radio" id="star3" name="rating" value="3">
+        <label for="star3">&#9733;</label>
+        
+        <input type="radio" id="star2" name="rating" value="2">
+        <label for="star2">&#9733;</label>
+        
+        <input type="radio" id="star1" name="rating" value="1">
+        <label for="star1">&#9733;</label>
+      </div>
+      <button type="submit" class="submit-btn">Submit Rating</button>
+    </form>
+  </div>
+  <footer>
+    &copy; 2025 Mess Management System | Designed for Smart Campuses
+  </footer>
+  
+</body>
+</html>

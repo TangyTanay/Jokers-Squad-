@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Management Portal</title>
+    <link rel="stylesheet" href="feedback.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+      
+</head>
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="fas fa-bars"></i>
+        </label>
+        <label class="logo">MessPortal</label>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Booking.html">Booking</a></li>
+            <li><a href="Billing.html">Billing</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+
+        </ul>
+        
+    </nav>
+     <section class="feedback-container">
+        <h1 class="ti">Feedback System</h1>
+        
+        <div class="card">
+            <h2><i class="fas fa-utensils"></i> </h2>
+            <form>
+                <label>Rate Quality:</label>
+                <div class="stars">
+                    <input type="radio" name="quality" id="q5"><label for="q5">&#9733;</label>
+                    <input type="radio" name="quality" id="q4"><label for="q4">&#9733;</label>
+                    <input type="radio" name="quality" id="q3"><label for="q3">&#9733;</label>
+                    <input type="radio" name="quality" id="q2"><label for="q2">&#9733;</label>
+                    <input type="radio" name="quality" id="q1"><label for="q1">&#9733;</label>
+                </div>
+
+                <label>Rate Taste:</label>
+                <div class="stars">
+                    <input type="radio" name="taste" id="t5"><label for="t5">&#9733;</label>
+                    <input type="radio" name="taste" id="t4"><label for="t4">&#9733;</label>
+                    <input type="radio" name="taste" id="t3"><label for="t3">&#9733;</label>
+                    <input type="radio" name="taste" id="t2"><label for="t2">&#9733;</label>
+                    <input type="radio" name="taste" id="t1"><label for="t1">&#9733;</label>
+                </div>
+
+                <label>Rate Quantity:</label>
+                <div class="stars">
+                    <input type="radio" name="quantity" id="qt5"><label for="qt5">&#9733;</label>
+                    <input type="radio" name="quantity" id="qt4"><label for="qt4">&#9733;</label>
+                    <input type="radio" name="quantity" id="qt3"><label for="qt3">&#9733;</label>
+                    <input type="radio" name="quantity" id="qt2"><label for="qt2">&#9733;</label>
+                    <input type="radio" name="quantity" id="qt1"><label for="qt1">&#9733;</label>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-lightbulb"></i> Suggestions Box</h2>
+            <form>
+                <textarea placeholder="Suggest new meals or improvements..."></textarea>
+                <button type="submit">Submit Suggestion</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-exclamation-circle"></i> Complaint Management</h2>
+            <form>
+                <textarea placeholder="Enter your complaint here..."></textarea>
+                <button type="submit">Submit Complaint</button>
+            </form>
+        </div>
+    </section>
+
+<footer>
+    &copy; 2025 Mess Management System | Designed for Smart Campuses
+  </footer>
+</body>
+</html>
